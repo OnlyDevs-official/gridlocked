@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feed | Gridlocked</title>
+    <style>
+        body{
+            background-color: black;
+        }
+        #feedbar{
+            background-color: rgb(0, 76, 255);
+            width: 640px;
+            border-radius: 20px;
+            margin-left: 410px;
+        }
+        h1{
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(255, 255, 255);
+            font-size: 30px;
+            margin-left: 15px;
+            margin-bottom: 15px;
+        }
+        #feedbox{
+            margin-left: 335px;
+            height: 600px;
+            background-color: rgb(102, 102, 102);
+            border-radius: 5px;
+            width: 800px
+        
+        
+        }
+        h2{
+            font-size: 40px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: aliceblue;
+            margin-left: 30px;
+        }
+        h3{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin-left: 15px;
+        }   
+        #blog1{
+            background-color: aliceblue;
+            border-radius: 10px;
+            width: 750px;
+            margin-left: 26px;
+        }
+        #readmore1{
+            margin-left: 13px;
+            margin-bottom: 10px;
+        }
+                #boxtop{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: rgba(0, 0, 0, 0.433);
+            border-radius: 30px;
+            width: 600px;
+            margin-left: 420px;
+            position: fixed;
+            opacity: 1;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 10px;
+            z-index: 100;
+        }
+                #feedbutton{
+            margin-top: 10px;
+            margin-bottom: 10px;
+            margin-left: 11px;
+            width: 80px;
+            height: 30px;
+            background-color: #006eff;
+            display: block;
+            border: none;
+        }
+                button{
+            font-family: 'Segoe UI'sans-serif;
+            color: white;   
+            background-color: rgb(0, 0, 0);
+            font-family: 'Segoe UI',sans-serif;
+            border-color: rgb(0, 0, 0);
+            height: 40px;
+            width:80px;
+            margin-top: -100px;
+            position: sticky;
+            border-radius: 15px;
+        }
+                #aboutbutton{
+            margin-top: 10px;
+            margin-bottom: 10px;
+            margin-left: 11px;
+            width: 100px;
+            height: 30px;
+            background-color: #006eff;
+            display: block;
+            border: none;
+            margin-left:
+        }
+    
+    </style>
+</head>
+<body>
+     <div id="boxtop">
+     <h1> Gridlocked </h1>
+     <button onclick="document.location='index.html'" id  ="aboutbutton">Home</button>
+     <button onclick="document.location='about.html'" id  ="aboutbutton">Know More</button>
+     <button onclick="document.location='feed.html'" id  ="feedbutton">Feed</button>
+    </div>
+<br>
+<br>
+<br>    
+<br>
+<br>
+
+
+<div id="feedbar">
+<h2> Feed </h2>
+    </div>
+<div id="feedbox">
+    <h3>Latest Blogs</h3>
+    <div id="blog1">
+        <h3>Clients don't understand design.    (And that's on us).</h3>
+        <button onclick="document.location='blog1.html'" id="readmore1"> Read More</button>
+    </div>
+</div>
+</body>
+</html>
